@@ -1,4 +1,5 @@
 
+
 # AUTOS TEMPLATE
 
 Experience the power of a fully functional, sleek, and responsive auto workshop template designed to cater to the needs of modern workshops seamlessly. Elevate your day-to-day transactions with ease and efficiency, enhancing productivity and customer satisfaction to drive greater sales and profitability.
@@ -18,8 +19,7 @@ Experience the power of a fully functional, sleek, and responsive auto workshop 
 
 
 ```bash
-  Clone the repository:
-  https://github.com/chiizzy1/autos-template.git
+  git clone https://github.com/chiizzy1/autos-template.git
 ```
     
 ```bash
@@ -123,4 +123,3 @@ If you would like to contribute to Car Clinic, please follow these steps:
 ## License
 
 [MIT](https://choosealicense.com/licenses/mit/)
-
